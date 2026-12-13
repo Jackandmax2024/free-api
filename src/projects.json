@@ -1,0 +1,68 @@
+[
+  {
+    "id": "injector",
+    "name": "injector.js",
+    "description": "JavaScript injector menu system with bookmarklet and extension tooling.",
+    "tags": [
+      "javascript",
+      "bookmarklet",
+      "tools"
+    ],
+    "url": "https://github.com/Jackandmax2024/injector.js"
+  },
+  {
+    "id": "codeflow",
+    "name": "CodeFlow",
+    "description": "Multi-tab browser-based code editor replicating VS Code.",
+    "tags": [
+      "javascript",
+      "editor",
+      "browser"
+    ],
+    "url": ""
+  },
+  {
+    "id": "echoform",
+    "name": "Echoform",
+    "description": "Pure C 3D puzzle-platformer with a custom engine.",
+    "tags": [
+      "c",
+      "game",
+      "3d"
+    ],
+    "url": ""
+  },
+  {
+    "id": "rocket-browser",
+    "name": "Rocket League Browser Game",
+    "description": "Rocket League-style browser games built with Three.js and HTML.",
+    "tags": [
+      "threejs",
+      "game",
+      "html"
+    ],
+    "url": ""
+  },
+  {
+    "id": "factionsvr-tools",
+    "name": "FactionSVR Tools",
+    "description": "Browser tools and dashboards built around the FactionSVR game API.",
+    "tags": [
+      "api",
+      "dashboard",
+      "game"
+    ],
+    "url": ""
+  },
+  {
+    "id": "minescript-menu",
+    "name": "Minescript Menu",
+    "description": "Minescript Python bridge with a localhost browser UI for chat and scripts.",
+    "tags": [
+      "python",
+      "minecraft",
+      "minescript"
+    ],
+    "url": ""
+  }
+]

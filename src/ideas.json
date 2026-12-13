@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Bookmarklet toolbox",
+    "difficulty": "easy",
+    "description": "A page-level menu with color picker, element inspector and text replacer."
+  },
+  {
+    "id": 2,
+    "title": "Browser physics sandbox",
+    "difficulty": "medium",
+    "description": "Drop shapes and watch them collide using a tiny 2D physics loop."
+  },
+  {
+    "id": 3,
+    "title": "Minecraft schematic viewer",
+    "difficulty": "hard",
+    "description": "Load JSON build files and preview them in 3D with Three.js."
+  },
+  {
+    "id": 4,
+    "title": "Typing speed game",
+    "difficulty": "easy",
+    "description": "Falling words that you must type before they hit the floor."
+  },
+  {
+    "id": 5,
+    "title": "Mod menu generator",
+    "difficulty": "medium",
+    "description": "Pick features in a form and download a ready-to-inject script."
+  },
+  {
+    "id": 6,
+    "title": "Pixel art editor",
+    "difficulty": "medium",
+    "description": "Canvas-based sprite editor with PNG export."
+  },
+  {
+    "id": 7,
+    "title": "Shader playground",
+    "difficulty": "hard",
+    "description": "Live-edit GLSL fragment shaders and see results instantly."
+  },
+  {
+    "id": 8,
+    "title": "Daily dashboard",
+    "difficulty": "easy",
+    "description": "Static page that pulls from this API to show a tip, fact and joke each day."
+  }
+]

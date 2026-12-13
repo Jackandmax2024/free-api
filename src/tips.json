@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Use console.table() to inspect arrays of objects in DevTools.",
+    "category": "javascript"
+  },
+  {
+    "id": 2,
+    "text": "Press Ctrl+Shift+P in DevTools to open the command menu.",
+    "category": "devtools"
+  },
+  {
+    "id": 3,
+    "text": "Use requestAnimationFrame for animation loops, never setInterval.",
+    "category": "javascript"
+  },
+  {
+    "id": 4,
+    "text": "Add ?v=123 to a URL to bust the cache while testing.",
+    "category": "web"
+  },
+  {
+    "id": 5,
+    "text": "structuredClone(obj) is the easy way to deep copy an object.",
+    "category": "javascript"
+  },
+  {
+    "id": 6,
+    "text": "Use CSS clamp() for fluid font sizes without media queries.",
+    "category": "css"
+  },
+  {
+    "id": 7,
+    "text": "Set a breakpoint on DOM changes: right-click an element, Break on.",
+    "category": "devtools"
+  },
+  {
+    "id": 8,
+    "text": "localStorage is per-origin, so bookmarklets share the host page's storage.",
+    "category": "web"
+  },
+  {
+    "id": 9,
+    "text": "Use performance.now() instead of Date.now() for precise timing.",
+    "category": "javascript"
+  },
+  {
+    "id": 10,
+    "text": "Object.fromEntries(new Map(...)) converts a Map to a plain object.",
+    "category": "javascript"
+  },
+  {
+    "id": 11,
+    "text": "In Three.js, reuse geometries and materials to save memory.",
+    "category": "threejs"
+  },
+  {
+    "id": 12,
+    "text": "Use AbortController to cancel fetch requests.",
+    "category": "javascript"
+  }
+]

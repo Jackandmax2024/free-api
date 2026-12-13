@@ -1,0 +1,5 @@
+{
+  "id": 8,
+  "text": "localStorage is per-origin, so bookmarklets share the host page's storage.",
+  "category": "web"
+}

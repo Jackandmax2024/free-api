@@ -1,0 +1,11 @@
+{
+  "id": "minescript-menu",
+  "name": "Minescript Menu",
+  "description": "Minescript Python bridge with a localhost browser UI for chat and scripts.",
+  "tags": [
+    "python",
+    "minecraft",
+    "minescript"
+  ],
+  "url": ""
+}

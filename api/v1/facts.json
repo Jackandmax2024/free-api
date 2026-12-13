@@ -1,0 +1,46 @@
+{
+  "collection": "facts",
+  "count": 8,
+  "data": [
+    {
+      "id": 1,
+      "text": "The first computer bug was a real moth found in a Harvard Mark II relay in 1947.",
+      "topic": "history"
+    },
+    {
+      "id": 2,
+      "text": "JavaScript was created in about 10 days in 1995.",
+      "topic": "programming"
+    },
+    {
+      "id": 3,
+      "text": "The first 1 GB hard drive, in 1980, weighed over 200 kg.",
+      "topic": "hardware"
+    },
+    {
+      "id": 4,
+      "text": "Minecraft was first released publicly in 2009 and was written in Java.",
+      "topic": "games"
+    },
+    {
+      "id": 5,
+      "text": "The @ symbol in email addresses was chosen by Ray Tomlinson in 1971.",
+      "topic": "history"
+    },
+    {
+      "id": 6,
+      "text": "The first website is still online at info.cern.ch.",
+      "topic": "web"
+    },
+    {
+      "id": 7,
+      "text": "A single Three.js scene can render millions of triangles at 60 FPS on modern GPUs.",
+      "topic": "graphics"
+    },
+    {
+      "id": 8,
+      "text": "The name Python comes from Monty Python, not the snake.",
+      "topic": "programming"
+    }
+  ]
+}

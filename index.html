@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack's Static API</title>
+<style>
+:root{--bg:#0b0f1a;--card:#131a2b;--text:#e8f1ff;--mute:#8a97b5;--accent:#b026ff;--cyan:#00f0ff;--line:#243049}
+@media (prefers-color-scheme: light){:root{--bg:#f4f6fb;--card:#fff;--text:#14182a;--mute:#5a6580;--line:#d9dff0;--cyan:#0077aa}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,Segoe UI,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:2rem 1.2rem 4rem}
+h1{font-size:2.2rem;margin:.2rem 0;background:linear-gradient(90deg,var(--accent),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mute);margin-bottom:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.9rem}
+pre{background:rgba(127,127,127,.12);padding:.8rem;border-radius:8px;overflow-x:auto;max-height:340px}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;padding:.5rem .7rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+input{flex:1;min-width:200px}
+button{background:var(--accent);border-color:var(--accent);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--cyan);border-color:var(--line)}
+.col{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.col:last-child{border:0}
+.pill{font-size:.75rem;color:var(--mute)}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Jack's Static API</h1>
+  <div class="sub">Free, read-only JSON served from GitHub Pages. CORS-open, no keys. <span id="status" class="pill"></span></div>
+
+  <div class="card">
+    <strong>Try it</strong>
+    <div class="row" style="margin-top:.6rem">
+      <input id="url" value="/api/v1/index.json" spellcheck="false">
+      <button id="go">GET</button>
+      <button class="ghost" id="copy">Copy URL</button>
+    </div>
+    <pre id="out">Loading…</pre>
+  </div>
+
+  <div class="card">
+    <strong>Collections</strong>
+    <div id="cols"><span class="pill">Loading…</span></div>
+  </div>
+
+  <div class="card">
+    <strong>Use it</strong>
+    <pre>fetch("https://jackandmax2024.github.io/api/v1/jokes.json")
+  .then(r =&gt; r.json())
+  .then(res =&gt; console.log(res.data));
+
+// or the helper:
+&lt;script src="https://jackandmax2024.github.io/api.js"&gt;&lt;/script&gt;
+await Api.random("jokes");
+await Api.get("colors", "neon-purple");
+await Api.search("tips", "css");
+await Api.where("projects", "tags", "game");</pre>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const out = $("#out"), urlBox = $("#url");
+async function run(path){
+  urlBox.value = path;
+  out.textContent = "Loading…";
+  try{
+    const r = await fetch(path);
+    const t = await r.text();
+    out.textContent = r.ok ? t : `${r.status} ${r.statusText}`;
+  }catch(e){ out.textContent = "Error: " + e.message; }
+}
+$("#go").onclick = () => run(urlBox.value.trim());
+urlBox.onkeydown = e => { if(e.key==="Enter") run(urlBox.value.trim()); };
+$("#copy").onclick = () => navigator.clipboard.writeText(new URL(urlBox.value, location.href).href);
+fetch("/api/v1/index.json").then(r=>r.json()).then(idx=>{
+  $("#cols").innerHTML = "";
+  for(const [name,c] of Object.entries(idx.collections)){
+    const d = document.createElement("div"); d.className="col";
+    d.innerHTML = `<div><code>/api/v1/${name}.json</code> <span class="pill">${c.count} items</span></div>`;
+    const b = document.createElement("button"); b.className="ghost"; b.textContent="Try";
+    b.onclick = () => run(`/api/v1/${name}.json`);
+    d.appendChild(b); $("#cols").appendChild(d);
+  }
+  $("#status").textContent = "· updated " + idx.generated.replace("T"," ").replace("+00:00"," UTC");
+  run("/api/v1/index.json");
+}).catch(()=>{ out.textContent = "Run scripts/build.py first, then reload."; });
+</script>
+</body>
+</html>

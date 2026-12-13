@@ -1,0 +1,6 @@
+{
+  "id": 7,
+  "title": "Shader playground",
+  "difficulty": "hard",
+  "description": "Live-edit GLSL fragment shaders and see results instantly."
+}

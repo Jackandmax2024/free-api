@@ -1,0 +1,11 @@
+{
+  "id": "rocket-browser",
+  "name": "Rocket League Browser Game",
+  "description": "Rocket League-style browser games built with Three.js and HTML.",
+  "tags": [
+    "threejs",
+    "game",
+    "html"
+  ],
+  "url": ""
+}

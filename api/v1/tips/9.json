@@ -1,0 +1,5 @@
+{
+  "id": 9,
+  "text": "Use performance.now() instead of Date.now() for precise timing.",
+  "category": "javascript"
+}

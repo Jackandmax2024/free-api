@@ -1,0 +1,6 @@
+{
+  "id": 2,
+  "title": "Browser physics sandbox",
+  "difficulty": "medium",
+  "description": "Drop shapes and watch them collide using a tiny 2D physics loop."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "injector",
+  "name": "injector.js",
+  "description": "JavaScript injector menu system with bookmarklet and extension tooling.",
+  "tags": [
+    "javascript",
+    "bookmarklet",
+    "tools"
+  ],
+  "url": "https://github.com/Jackandmax2024/injector.js"
+}

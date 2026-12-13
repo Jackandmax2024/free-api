@@ -1,0 +1,6 @@
+{
+  "id": 3,
+  "title": "Minecraft schematic viewer",
+  "difficulty": "hard",
+  "description": "Load JSON build files and preview them in 3D with Three.js."
+}

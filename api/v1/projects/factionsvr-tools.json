@@ -1,0 +1,11 @@
+{
+  "id": "factionsvr-tools",
+  "name": "FactionSVR Tools",
+  "description": "Browser tools and dashboards built around the FactionSVR game API.",
+  "tags": [
+    "api",
+    "dashboard",
+    "game"
+  ],
+  "url": ""
+}

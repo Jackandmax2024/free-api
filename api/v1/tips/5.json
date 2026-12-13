@@ -1,0 +1,5 @@
+{
+  "id": 5,
+  "text": "structuredClone(obj) is the easy way to deep copy an object.",
+  "category": "javascript"
+}

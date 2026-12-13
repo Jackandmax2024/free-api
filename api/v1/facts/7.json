@@ -1,0 +1,5 @@
+{
+  "id": 7,
+  "text": "A single Three.js scene can render millions of triangles at 60 FPS on modern GPUs.",
+  "topic": "graphics"
+}

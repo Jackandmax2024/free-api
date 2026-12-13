@@ -1,0 +1,6 @@
+{
+  "id": 8,
+  "title": "Daily dashboard",
+  "difficulty": "easy",
+  "description": "Static page that pulls from this API to show a tip, fact and joke each day."
+}

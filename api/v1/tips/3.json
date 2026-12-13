@@ -1,0 +1,5 @@
+{
+  "id": 3,
+  "text": "Use requestAnimationFrame for animation loops, never setInterval.",
+  "category": "javascript"
+}

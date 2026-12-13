@@ -1,0 +1,11 @@
+{
+  "id": "codeflow",
+  "name": "CodeFlow",
+  "description": "Multi-tab browser-based code editor replicating VS Code.",
+  "tags": [
+    "javascript",
+    "editor",
+    "browser"
+  ],
+  "url": ""
+}

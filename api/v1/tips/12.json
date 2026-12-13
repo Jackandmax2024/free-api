@@ -1,0 +1,5 @@
+{
+  "id": 12,
+  "text": "Use AbortController to cancel fetch requests.",
+  "category": "javascript"
+}

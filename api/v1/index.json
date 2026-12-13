@@ -1,0 +1,102 @@
+{
+  "name": "Jack's Static API",
+  "version": "v1",
+  "base": "https://jackandmax2024.github.io/api/v1",
+  "generated": "2026-12-13T04:12:17+00:00",
+  "collections": {
+    "colors": {
+      "count": 10,
+      "list": "https://jackandmax2024.github.io/api/v1/colors.json",
+      "item": "https://jackandmax2024.github.io/api/v1/colors/{id}.json",
+      "ids": [
+        "neon-purple",
+        "cyber-cyan",
+        "hot-pink",
+        "lime-pulse",
+        "sunset-orange",
+        "deep-space",
+        "ice-white",
+        "royal-blue",
+        "mint",
+        "crimson"
+      ]
+    },
+    "facts": {
+      "count": 8,
+      "list": "https://jackandmax2024.github.io/api/v1/facts.json",
+      "item": "https://jackandmax2024.github.io/api/v1/facts/{id}.json",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "ideas": {
+      "count": 8,
+      "list": "https://jackandmax2024.github.io/api/v1/ideas.json",
+      "item": "https://jackandmax2024.github.io/api/v1/ideas/{id}.json",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "jokes": {
+      "count": 8,
+      "list": "https://jackandmax2024.github.io/api/v1/jokes.json",
+      "item": "https://jackandmax2024.github.io/api/v1/jokes/{id}.json",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "projects": {
+      "count": 6,
+      "list": "https://jackandmax2024.github.io/api/v1/projects.json",
+      "item": "https://jackandmax2024.github.io/api/v1/projects/{id}.json",
+      "ids": [
+        "injector",
+        "codeflow",
+        "echoform",
+        "rocket-browser",
+        "factionsvr-tools",
+        "minescript-menu"
+      ]
+    },
+    "tips": {
+      "count": 12,
+      "list": "https://jackandmax2024.github.io/api/v1/tips.json",
+      "item": "https://jackandmax2024.github.io/api/v1/tips/{id}.json",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  }
+}
